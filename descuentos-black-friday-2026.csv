@@ -1,0 +1,17 @@
+edicion,fecha,ambito,ofertas_analizadas,ofertas_con_tachado,descuento_anunciado_mediana_pct,rebaja_real_mediana_pct,sin_rebaja_real,rebaja_real_desde_umbral,umbral_rebaja_real_pct,minimo_90_dias,tachado_sobre_maximo_30_dias,tiendas,igual_o_mas_caro,baja_menos_5,baja_5_10,baja_10_20,baja_20_o_mas,bajan_y_en_minimo_90_dias
+Un día normal de noviembre,2026-11-03,total,498,302,15,0,235,40,5,40,219,4,235,27,24,16,0,20
+Un día normal de noviembre,2026-11-03,tramo Menos de 600 €,,50,17.5,0,,7,,,,,,,,,,
+Un día normal de noviembre,2026-11-03,tramo De 600 a 1.000 €,,85,16.7,0,,16,,,,,,,,,,
+Un día normal de noviembre,2026-11-03,tramo Más de 1.000 €,,167,12.5,0,,17,,,,,,,,,,
+Antes del Black Friday,2026-11-13,total,461,372,19,2.7,166,153,5,99,207,4,166,53,28,44,81,71
+Antes del Black Friday,2026-11-13,tramo Menos de 600 €,,56,19.5,0,,19,,,,,,,,,,
+Antes del Black Friday,2026-11-13,tramo De 600 a 1.000 €,,102,20,2.7,,43,,,,,,,,,,
+Antes del Black Friday,2026-11-13,tramo Más de 1.000 €,,214,18.2,3.3,,91,,,,,,,,,,
+Black Friday,2026-11-27,total,437,386,20,7.8,98,231,5,115,206,4,98,57,57,61,113,102
+Black Friday,2026-11-27,tramo Menos de 600 €,,66,27.4,10.1,,45,,,,,,,,,,
+Black Friday,2026-11-27,tramo De 600 a 1.000 €,,109,21.2,7.2,,64,,,,,,,,,,
+Black Friday,2026-11-27,tramo Más de 1.000 €,,211,18.6,6.7,,122,,,,,,,,,,
+Cyber Monday,2026-11-30,total,403,354,20.3,9.1,85,220,5,116,187,4,85,49,49,62,109,104
+Cyber Monday,2026-11-30,tramo Menos de 600 €,,67,28.6,14.3,,44,,,,,,,,,,
+Cyber Monday,2026-11-30,tramo De 600 a 1.000 €,,98,23.1,7.9,,60,,,,,,,,,,
+Cyber Monday,2026-11-30,tramo Más de 1.000 €,,189,18.9,8.5,,116,,,,,,,,,,

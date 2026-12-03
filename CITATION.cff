@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Precios de portátiles en España — Datos abiertos de Planeta Portátil"
+message: "Si utilizas este conjunto de datos en un artículo, análisis o investigación, por favor cítalo con estos metadatos y enlaza a https://planetaportatil.com/estudios."
+type: dataset
+authors:
+  - family-names: "Castillo"
+    given-names: "Jorge"
+    affiliation: "Planeta Portátil"
+    email: "info@planetaportatil.com"
+version: "2026-12-01"
+date-released: "2026-12-01"
+license: "CC-BY-4.0"
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+url: "https://planetaportatil.com/estudios"
+abstract: "Datos agregados de los estudios publicados por Planeta Portátil sobre precios mensuales por configuración de memoria y almacenamiento y descuentos reales frente a descuentos anunciados en portátiles en España."
+keywords:
+  - portatiles
+  - laptops
+  - precios
+  - espana
+  - ram
+  - black-friday
+  - descuentos
+  - open-data

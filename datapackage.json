@@ -1,0 +1,275 @@
+{
+  "profile": "tabular-data-package",
+  "name": "planeta-portatil-precios-portatiles-espana",
+  "title": "Precios de portátiles en España — Datos abiertos de Planeta Portátil",
+  "description": "Conjunto de datos agregados de los estudios publicados por Planeta Portátil sobre precios y descuentos reales de portátiles en España.",
+  "version": "2026-12-01",
+  "id": "https://planetaportatil.com/estudios",
+  "homepage": "https://planetaportatil.com/estudios",
+  "created": "2026-12-01T09:00:53.450Z",
+  "keywords": [
+    "portatiles",
+    "laptops",
+    "precios",
+    "prices",
+    "espana",
+    "spain",
+    "ram",
+    "black-friday",
+    "descuentos",
+    "open-data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Jorge Castillo",
+      "role": "author",
+      "path": "https://planetaportatil.com/sobre-nosotros",
+      "organization": "Planeta Portátil"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Estudios con datos propios — Planeta Portátil",
+      "path": "https://planetaportatil.com/estudios"
+    }
+  ],
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "descuentos-black-friday-2026",
+      "path": "descuentos-black-friday-2026.csv",
+      "title": "Black Friday 2026: cuánto bajan de verdad los portátiles",
+      "description": "Cifras agregadas por edición y tramo de precio que comparan el descuento anunciado con la rebaja real frente al precio habitual en portátiles en España, sin identificar tiendas.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\n",
+        "header": true
+      },
+      "homepage": "https://planetaportatil.com/estudios/descuentos-black-friday-2026",
+      "schema": {
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "edicion",
+            "type": "string",
+            "description": "Etiqueta de la edición del estudio (por ejemplo, «Black Friday» o «Cyber Monday»)."
+          },
+          {
+            "name": "fecha",
+            "type": "date",
+            "description": "Fecha de captura de los precios analizados en la edición (AAAA-MM-DD)."
+          },
+          {
+            "name": "ambito",
+            "type": "string",
+            "description": "Ámbito de la fila: «total» para el conjunto de ofertas o «tramo …» para un tramo de precio."
+          },
+          {
+            "name": "ofertas_analizadas",
+            "type": "integer",
+            "description": "Número total de ofertas de portátiles analizadas en la edición (solo en la fila «total»)."
+          },
+          {
+            "name": "ofertas_con_tachado",
+            "type": "integer",
+            "description": "Número de ofertas con precio tachado o descuento anunciado."
+          },
+          {
+            "name": "descuento_anunciado_mediana_pct",
+            "type": "number",
+            "description": "Mediana del descuento anunciado publicado por las tiendas (%)."
+          },
+          {
+            "name": "rebaja_real_mediana_pct",
+            "type": "number",
+            "description": "Mediana de la rebaja real frente al precio habitual previo (%)."
+          },
+          {
+            "name": "sin_rebaja_real",
+            "type": "integer",
+            "description": "Ofertas con precio tachado que cuestan lo mismo o más que su precio habitual (solo en «total»)."
+          },
+          {
+            "name": "rebaja_real_desde_umbral",
+            "type": "integer",
+            "description": "Ofertas con precio tachado que muestran una bajada real significativa frente a su precio habitual."
+          },
+          {
+            "name": "umbral_rebaja_real_pct",
+            "type": "number",
+            "description": "Porcentaje mínimo de bajada real considerado relevante en la edición (%) (solo en «total»)."
+          },
+          {
+            "name": "minimo_90_dias",
+            "type": "integer",
+            "description": "Ofertas analizadas que marcan su precio mínimo de los últimos 90 días (solo en «total»)."
+          },
+          {
+            "name": "tachado_sobre_maximo_30_dias",
+            "type": "integer",
+            "description": "Ofertas cuyo precio tachado supera el precio máximo observado en los 30 días previos (solo en «total»)."
+          },
+          {
+            "name": "tiendas",
+            "type": "integer",
+            "description": "Número total de tiendas distintas incluidas en la edición, sin identificarlas (solo en «total»)."
+          },
+          {
+            "name": "igual_o_mas_caro",
+            "type": "integer",
+            "description": "Ofertas con precio tachado igual o más caro que su precio habitual (solo en «total»)."
+          },
+          {
+            "name": "baja_menos_5",
+            "type": "integer",
+            "description": "Ofertas con precio tachado cuya rebaja real es inferior al 5 % (solo en «total»)."
+          },
+          {
+            "name": "baja_5_10",
+            "type": "integer",
+            "description": "Ofertas con precio tachado cuya rebaja real está entre el 5 % y el 10 % (solo en «total»)."
+          },
+          {
+            "name": "baja_10_20",
+            "type": "integer",
+            "description": "Ofertas con precio tachado cuya rebaja real está entre el 10 % y el 20 % (solo en «total»)."
+          },
+          {
+            "name": "baja_20_o_mas",
+            "type": "integer",
+            "description": "Ofertas con precio tachado cuya rebaja real es del 20 % o superior (solo en «total»)."
+          },
+          {
+            "name": "bajan_y_en_minimo_90_dias",
+            "type": "integer",
+            "description": "Ofertas con rebaja real significativa que además marcan mínimo de 90 días (solo en «total»)."
+          }
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "precio-portatiles-ram",
+      "path": "precio-portatiles-ram.csv",
+      "title": "¿Están subiendo los portátiles por la RAM?",
+      "description": "Serie mensual agregada por edición, segmento (resto de marcas y Mac) y configuración de memoria RAM y almacenamiento, con mediana disponible e índice encadenado del mismo portátil.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "lineTerminator": "\n",
+        "header": true
+      },
+      "homepage": "https://planetaportatil.com/estudios/precio-portatiles-ram",
+      "schema": {
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "edicion",
+            "type": "yearmonth",
+            "description": "Periodo de la edición del estudio en formato AAAA-MM."
+          },
+          {
+            "name": "fecha_calculo",
+            "type": "date",
+            "description": "Fecha en la que se calculó la edición del estudio (AAAA-MM-DD)."
+          },
+          {
+            "name": "segmento",
+            "type": "string",
+            "description": "Segmento del catálogo: «resto» (marcas generales) o «mac» (Apple Mac, analizado aparte)."
+          },
+          {
+            "name": "configuracion",
+            "type": "string",
+            "description": "Clave de la configuración de memoria RAM y almacenamiento, o «todas» para el agregado del segmento."
+          },
+          {
+            "name": "etiqueta",
+            "type": "string",
+            "description": "Nombre legible en español de la configuración de memoria y almacenamiento."
+          },
+          {
+            "name": "ram_gb",
+            "type": "integer",
+            "description": "Memoria RAM de la configuración en gigabytes (vacío en la fila agregada «todas»)."
+          },
+          {
+            "name": "ssd_gb",
+            "type": "integer",
+            "description": "Almacenamiento SSD de la configuración en gigabytes (vacío en la fila agregada «todas»)."
+          },
+          {
+            "name": "portatiles_configuracion",
+            "type": "integer",
+            "description": "Número total de portátiles distintos observados en esa configuración durante la ventana del estudio."
+          },
+          {
+            "name": "mes",
+            "type": "yearmonth",
+            "description": "Mes de observación en formato AAAA-MM."
+          },
+          {
+            "name": "portatiles_disponibles",
+            "type": "integer",
+            "description": "Número de portátiles con precio disponible en ese mes."
+          },
+          {
+            "name": "mediana_disponibles_eur",
+            "type": "number",
+            "description": "Precio mediano en euros de los portátiles disponibles ese mes (vacío sin cobertura mensual suficiente)."
+          },
+          {
+            "name": "pares_mes_anterior",
+            "type": "integer",
+            "description": "Número de portátiles idénticos con precio en ese mes y en el mes anterior."
+          },
+          {
+            "name": "suben_pct",
+            "type": "number",
+            "description": "Porcentaje de portátiles emparejados cuyo precio subió respecto al mes anterior."
+          },
+          {
+            "name": "bajan_pct",
+            "type": "number",
+            "description": "Porcentaje de portátiles emparejados cuyo precio bajó respecto al mes anterior."
+          },
+          {
+            "name": "indice_mismo_portatil",
+            "type": "number",
+            "description": "Índice encadenado del precio del mismo portátil mes a mes (primer mes de la serie = 100)."
+          },
+          {
+            "name": "variacion_indice_pct",
+            "type": "number",
+            "description": "Variación porcentual acumulada del índice del mismo portátil respecto al primer mes."
+          },
+          {
+            "name": "precio_equivalente_eur",
+            "type": "number",
+            "description": "Precio equivalente en euros resultante de aplicar el índice acumulado sobre la mediana inicial."
+          }
+        ]
+      }
+    }
+  ]
+}
